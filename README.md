@@ -6,7 +6,7 @@ Réplica del sitio actual con los cambios de la revisión UX/UI. Son 4 archivos 
 Subí `index.html`, `style.css`, `app.js`, `reviews.js` y `stock.js` en lugar de los actuales, en el mismo lugar donde están las carpetas `img/`, `autos/` y `mini/`. Para verlo antes de publicar, descomprimí el zip y abrí `index.html` con doble clic. Abierto así, toma las fotos y las fuentes del sitio publicado, así que necesita internet. Publicado en el hosting, usa sus propias carpetas.
 
 ## Qué cambió
-1. **Portada:** botones «Ver vehículos disponibles» y «Consultar por WhatsApp» en el bloque principal.
+1. **Portada:** sin botones en el banner (decisión de Agustin); el WhatsApp queda en el encabezado y en la franja de contacto.
 2. **Encabezado:** se quitaron Instagram y Facebook (siguen en el pie). El botón de WhatsApp dice «Consultar» y conserva el texto en el celular.
 3. **Menú:** la sección marcada sigue a la que se está mirando al desplazarse.
 4. **Ficha:**
