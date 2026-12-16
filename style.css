@@ -467,8 +467,8 @@ footer#contacto{background:none;color:var(--ink);padding:0}
 .hero .scene img{object-position:30% 40%}
 .hero .scene:after{background:linear-gradient(180deg,#1a293d 0%,#1a293d66 9%,transparent 24%,transparent 91%,#131b25)}
 }
-/* Pie final: cuando las dos líneas van una debajo de la otra, la primera queda centrada */
+/* Pie final: cuando las dos líneas van una debajo de la otra, quedan centradas */
 @media(max-width:900px){
 .foot-fine .wrap{flex-direction:column;gap:10px}
-.foot-fine .wrap span:first-child{align-self:center;text-align:center}
+.foot-fine .wrap span{align-self:center;text-align:center}
 }
