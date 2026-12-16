@@ -472,3 +472,5 @@ footer#contacto{background:none;color:var(--ink);padding:0}
 .foot-fine .wrap{flex-direction:column;gap:10px}
 .foot-fine .wrap span{align-self:center;text-align:center}
 }
+/* En el celular, sin el botón «Consultar» del encabezado */
+@media(max-width:700px){.utilities .btn.quick{display:none}}
