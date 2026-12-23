@@ -460,13 +460,6 @@ header .logo:focus-visible{outline-color:#1169ff}
 @media(max-width:700px){header:before{--side:5%;width:calc(var(--side) + min(42vw,155px) + 34px);clip-path:polygon(0 0,100% 0,calc(100% - 19px) 100%,0 100%)}}
 @media(max-width:410px){header:before{--side:3%}}
 
-/* WhatsApp flotante. Se oculta sobre la sección de contacto, que ya tiene su botón, y en la ficha del celular, que tiene la barra de consulta */
-.wa-float{position:fixed;z-index:4;right:max(20px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));width:60px;height:60px;display:grid;place-items:center;border-radius:50%;background:#178a43;color:#fff;box-shadow:0 4px 16px #0004;transition:background .18s,opacity .18s,visibility .18s}
-.wa-float:hover{background:#11713a}
-.wa-float svg{width:32px;height:32px}
-.wa-float.away{opacity:0;visibility:hidden}
-@media(max-width:800px){.with-buybar .wa-float{display:none}}
-
 /* 8. Banner: foto real del frente de la agencia, a la derecha, fundida con el azul */
 .hero{background:#0d1a30}
 /* El título entra en la parte azul y no tapa el cartel de la foto */
