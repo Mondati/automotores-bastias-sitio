@@ -23,7 +23,7 @@ header{position:relative;z-index:5;background:#fff;box-shadow:0 1px 0 #14234612}
 .logo{width:clamp(163px,13.5vw,200px);margin-left:-.3%}
 .logo img{width:100%;height:auto}
 nav{gap:clamp(22px,2.3vw,40px);height:100%}
-nav a{position:relative;display:flex;align-items:center;height:100%;font-size:1rem;letter-spacing:-.02em;font-weight:600}
+nav a{position:relative;display:flex;align-items:center;height:100%;font-size:1rem;font-weight:600}
 nav a[aria-current],nav a:hover,.textlink,.icon:hover{color:var(--blue)}
 nav a[aria-current]::after{content:'';position:absolute;bottom:17%;height:3px;border-radius:3px;background:currentColor;left:0;right:0}
 .utilities{gap:20px}
@@ -31,7 +31,7 @@ nav a[aria-current]::after{content:'';position:absolute;bottom:17%;height:3px;bo
 .icon,.circle{width:44px;height:44px;border-radius:50%;flex:none}
 .circle{border:1px solid #ced4e0;background:white;color:var(--ink)}
 .circle:hover,.outline:hover{background:#edf3ff;border-color:#7eaaff;color:var(--blue)}
-.btn{background:var(--blue);border:1px solid transparent;color:#fff;border-radius:var(--r-control);min-height:50px;padding:12px 23px;line-height:1.3;letter-spacing:-.01em}
+.btn{background:var(--blue);border:1px solid transparent;color:#fff;border-radius:var(--r-control);min-height:50px;padding:12px 23px;line-height:1.3}
 .btn:not(.outline):hover{background:#003fc8}
 .outline{background:white;color:var(--blue);border-color:#bbcaeb}
 #toggle{display:none}
@@ -40,24 +40,24 @@ nav a[aria-current]::after{content:'';position:absolute;bottom:17%;height:3px;bo
 .scene{overflow:hidden;z-index:-1}
 .scene img{height:96%;object-position:61% 54%}
 .scene:after{content:'';background:linear-gradient(0deg,#10151b 0%,transparent 13%),linear-gradient(90deg,rgba(5,13,24,.51),rgba(5,13,24,.24) 34%,transparent 57%)}
-h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:-.045em}
-.copy h1{font-size:clamp(3.6rem,5.25vw,5.65rem);line-height:1.015;letter-spacing:-.054em;margin:20px 0}
-.copy p{font-size:clamp(1.08rem,1.33vw,1.35rem);font-weight:400;color:#f5f7fb;letter-spacing:-.006em}
+h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:0}
+.copy h1{font-size:clamp(3.6rem,5.25vw,5.65rem);line-height:1.015;margin:20px 0}
+.copy p{font-size:clamp(1.08rem,1.33vw,1.35rem);font-weight:400;color:#f5f7fb}
 .finder{background:white;border-radius:var(--r-box);box-shadow:0 9px 32px #0b1b391a,0 1px 5px #0b1b390a;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) .82fr;align-items:center;padding:21px 22px 21px 4px;min-height:102px}
 .field{display:flex;flex-direction:column;position:relative;gap:5px;padding:0 clamp(20px,2vw,38px);cursor:pointer;min-width:0}
 .field+.field{border-left:1px solid var(--line)}
-.field span{font-size:.9375rem;font-weight:700;letter-spacing:-.015em}
+.field span{font-size:.9375rem;font-weight:700}
 select{appearance:none;border:0;border-radius:0;color:var(--muted);background:transparent;cursor:pointer;min-width:0;padding:0 24px 0 0;max-width:100%;text-overflow:ellipsis}
-.field select{width:100%;padding-top:27px;margin-top:-27px;z-index:1;letter-spacing:-.015em}
+.field select{width:100%;padding-top:27px;margin-top:-27px;z-index:1}
 .field svg,.sort svg{position:absolute;right:clamp(18px,1.9vw,34px);bottom:3px;color:#243551;pointer-events:none;width:18px;height:18px}
 .field:hover span,.field select:valid:not([data-empty]){color:var(--blue)}
 .finder .btn{height:100%;padding-inline:24px;font-size:1.0625rem;min-height:56px}
-h2{font-size:clamp(1.8rem,2.5vw,2.55rem)}
+h2{font-size:clamp(1.8rem,2.5vw,2.55rem);letter-spacing:-.005em}
 .highlights{margin-block:clamp(46px,4vw,68px) 72px}
 .titlebar,.split,.about,.fine,.bar,.row{justify-content:space-between;gap:18px}
 .titlebar{margin-bottom:24px}
 .actions{gap:10px}
-.textlink{font-size:1rem;letter-spacing:-.015em}
+.textlink{font-size:1rem}
 .textlink:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
 .actions .textlink{margin-right:14px}
 .rail,.grid{--cols:3;display:grid;gap:var(--gap)}
@@ -72,12 +72,12 @@ h2{font-size:clamp(1.8rem,2.5vw,2.55rem)}
 @media(hover:hover){.tile a:hover img{transform:scale(1.035)}}
 .shot small,.photo-count{position:absolute;left:15px;bottom:14px;display:flex;align-items:center;gap:6px;background:#0c1323ba;color:white;border-radius:var(--r-control);padding:5px 9px;line-height:1.3;font-size:.8125rem;font-weight:600}
 .caption{padding:20px 21px;flex:1;display:flex;flex-direction:column}
-.caption h3{font-size:1.4rem;letter-spacing:-.035em}
+.caption h3{font-size:1.4rem}
 .caption p,.sub{color:var(--muted);margin:5px 0 16px}
 .specs{display:flex;align-items:center;gap:8px 13px;flex-wrap:wrap;font-size:.875rem;font-weight:500;color:#3e4b61;margin-top:auto}
 .specs span,.footgrid h3{display:flex;align-items:center;gap:6px}
 .specs svg{width:17px;color:#62708a}
-.price{display:block;font-size:1.35rem;letter-spacing:-.035em;margin-top:17px;border-top:1px solid var(--line);padding-top:15px;line-height:1.2}
+.price{display:block;font-size:1.35rem;margin-top:17px;border-top:1px solid var(--line);padding-top:15px;line-height:1.2}
 .all{margin-top:34px;text-align:center}
 .finance{background:#f1f6ff;padding-block:60px}
 .split,.about{gap:8%}
@@ -89,7 +89,7 @@ h2{font-size:clamp(1.8rem,2.5vw,2.55rem)}
 .about a{margin-top:12px}
 footer{color:white;background:#0d1a30;padding:56px 0 25px}
 .footgrid{display:grid;grid-template-columns:1fr 1fr 1fr;margin-block:34px 44px;gap:28px}
-.footgrid h3{font-size:1.125rem;letter-spacing:-.01em;gap:10px;margin-bottom:12px}
+.footgrid h3{font-size:1.125rem;gap:10px;margin-bottom:12px}
 .footgrid h3 svg{color:#82b0ff}
 .footgrid p,.footgrid a{color:#d6e1f2;line-height:1.75;overflow-wrap:anywhere}
 .footgrid a{display:block;width:fit-content}
@@ -122,7 +122,7 @@ footer{color:white;background:#0d1a30;padding:56px 0 25px}
 .thumbs button[aria-pressed=true]{border-color:var(--blue)}
 .thumbs img{height:65px;width:82px;border-radius:var(--r-control)}
 .sub{font-size:1.15rem}
-.amount{font-size:1.8rem;color:var(--blue);letter-spacing:-.03em}
+.amount{font-size:1.8rem;color:var(--blue)}
 dl{display:grid;grid-template-columns:1fr 1fr;gap:15px 20px;padding-block:20px;margin-block:20px 24px;border-block:1px solid var(--line)}
 dt,.note{font-size:.9rem;color:var(--muted)}
 dd{margin:2px 0 0;font-weight:700}
@@ -228,7 +228,7 @@ html{scroll-padding-top:68px}
 .copy h1{font-size:2.36rem}
 .field span{font-size:.875rem}
 .titlebar h2{max-width:65%;font-size:1.37rem}
-.field:nth-child(4) select{letter-spacing:-.04em}
+.field:nth-child(4) select{}
 }
 /* Reseñas */
 #opiniones{background:var(--light);padding:clamp(40px,5vw,76px) 0}
@@ -249,7 +249,7 @@ html{scroll-padding-top:68px}
 #opiniones figure:nth-child(even) figcaption span{background:#dbf4ef;color:#14624e}
 #opiniones figure:nth-child(3) figcaption span{background:#eee6ff;color:#563198}
 #opiniones figcaption:after{content:'';background:url('img/google.png') center/contain no-repeat;width:21px;height:21px;margin-left:auto}
-#opiniones blockquote{background:transparent;padding:0;font-size:1.08rem;line-height:1.5;letter-spacing:-.012em;margin:8px 0 0}
+#opiniones blockquote{background:transparent;padding:0;font-size:1.08rem;line-height:1.5;margin:8px 0 0}
 .dots{margin-left:-10px}
 .dots button{width:32px;min-height:44px;display:grid;place-items:center}
 .dots button:after{content:'';width:9px;height:9px;border-radius:7px;background:#929eb2}
@@ -354,7 +354,7 @@ nav{gap:15px}nav a{font-size:.93rem}
 @media(max-width:800px){
 .buybar:not([hidden]){display:flex;position:fixed;inset:auto 0 0 0;z-index:20;align-items:center;justify-content:space-between;gap:12px;background:#fff;padding:10px 5% calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 18px #0b1b3922}
 .buybar div{display:flex;flex-direction:column;min-width:0}
-.buybar strong{font-size:1.15rem;color:var(--blue);letter-spacing:-.02em;line-height:1.2}
+.buybar strong{font-size:1.15rem;color:var(--blue);line-height:1.2}
 .buybar span{font-size:.85rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .buybar .btn{flex:none;min-height:48px;padding:10px 18px;gap:8px}
 body.with-buybar{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
