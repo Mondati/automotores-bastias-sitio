@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-/* Fotos y fuentes: si el sitio se abre desde la compu (file://) o desde un lugar sin las carpetas img/, autos/ y mini/,
+/* Fotos: si el sitio se abre desde la compu (file://) o desde un lugar sin las carpetas img/, autos/ y mini/,
    se toman del sitio publicado. Para forzarlo, definí window.ASSET_BASE antes de cargar app.js. */
 const ORIGIN_HOST='automotores-bastiass-mendoza.agustinmondati.chatgpt.site';
 /* Fuera del sitio publicado (la compu o GitHub Pages) las fotos de img/, autos/ y mini/ se piden al sitio publicado */
@@ -9,9 +9,8 @@ if(ASSET){
 const LOCAL=['img/banner-frente.webp'];
 document.querySelectorAll('img[src]').forEach(img=>{const s=img.getAttribute('src');if(/^(img|autos|mini)\//.test(s)&&!LOCAL.includes(s))img.src=ASSET+s});
 const st=document.createElement('style');
-st.textContent=['400','500','600','700','800'].map(w=>`@font-face{font-family:DM;src:url(${ASSET}img/${w}.ttf) format('truetype');font-weight:${w};font-display:swap}`).join('')+`#opiniones figcaption:after{background-image:url(${ASSET}img/google.png)}`;
+st.textContent=`#opiniones figcaption:after{background-image:url(${ASSET}img/google.png)}`;
 document.head.appendChild(st);
-const gf=document.createElement('link');gf.rel='stylesheet';gf.href='https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap';document.head.appendChild(gf);
 }
 const paths={
 pin:'M20 10c0 5.8-8 12-8 12s-8-6.2-8-12a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',
@@ -202,7 +201,7 @@ function detail(c){
 current=c;index=0;
 const bar=$('#buybar');
 if(!c){$('#vehicle').innerHTML=empty('Publicación no encontrada','Podés buscar otra unidad en el catálogo.');bar.hidden=true;return}
-const facts=[['Año',c.year],['Kilometraje',c.km?km(c):'A confirmar'],['Transmisión',c.trans],['Combustible',c.fuel],['Color',c.color],['Tracción',c.traction],['Plazas',c.seats],['Puertas',c.doors]];
+const facts=[['Tipo',c.kind],['Año',c.year],['Kilometraje',c.km?km(c):'A confirmar'],['Transmisión',c.trans],['Combustible',c.fuel],['Color',c.color],['Tracción',c.traction],['Plazas',c.seats],['Puertas',c.doors]];
 $('#vehicle').innerHTML=`<a href="#vehiculos" id="back" class="back">${icon('prev')}${history.state?.from==='inicio'?'Volver a destacados':'Volver al catálogo'}</a>
 <div class="detail">
 <div class="album"><div class="mainphoto">
@@ -210,7 +209,7 @@ $('#vehicle').innerHTML=`<a href="#vehiculos" id="back" class="back">${icon('pre
 <button class="circle left" data-move="-1" aria-label="Foto anterior">${icon('prev')}</button><button class="circle right" data-move="1" aria-label="Siguiente foto">${icon('next')}</button>
 <span class="photo-count" role="status"></span></div>
 <div class="thumbs">${Array.from({length:c.n},(_,i)=>`<button data-photo="${i}" aria-label="Foto ${i+1} de ${c.n}"><img src="${photo(c,i).replace(/autos\/([^/]+)$/,'mini/$1')}" loading="lazy" alt=""></button>`).join('')}</div></div>
-<div class="info"><div class="over">${c.kind} · ${c.year}</div>
+<div class="info">
 <h1>${nameOf(c)}</h1><p class="sub">${c.version}</p>
 <strong class="amount">${price(c)}</strong>
 <p class="note">${c.price?'Precio de referencia. Confirmá la disponibilidad antes de venir a la agencia.':'Consultá el precio y la disponibilidad con la agencia.'}</p>
