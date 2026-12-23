@@ -202,7 +202,7 @@ function detail(c){
 current=c;index=0;
 const bar=$('#buybar');
 if(!c){$('#vehicle').innerHTML=empty('Publicación no encontrada','Podés buscar otra unidad en el catálogo.');bar.hidden=true;return}
-const facts=[['Año',c.year],['Kilometraje',c.km?km(c):'A confirmar'],['Transmisión',c.trans],['Combustible',c.fuel],['Color',c.color],['Tracción',c.traction],['Plazas',c.seats],['Puertas',c.doors]];
+const facts=[['Tipo',c.kind],['Año',c.year],['Kilometraje',c.km?km(c):'A confirmar'],['Transmisión',c.trans],['Combustible',c.fuel],['Color',c.color],['Tracción',c.traction],['Plazas',c.seats],['Puertas',c.doors]];
 $('#vehicle').innerHTML=`<a href="#vehiculos" id="back" class="back">${icon('prev')}${history.state?.from==='inicio'?'Volver a destacados':'Volver al catálogo'}</a>
 <div class="detail">
 <div class="album"><div class="mainphoto">
@@ -210,7 +210,7 @@ $('#vehicle').innerHTML=`<a href="#vehiculos" id="back" class="back">${icon('pre
 <button class="circle left" data-move="-1" aria-label="Foto anterior">${icon('prev')}</button><button class="circle right" data-move="1" aria-label="Siguiente foto">${icon('next')}</button>
 <span class="photo-count" role="status"></span></div>
 <div class="thumbs">${Array.from({length:c.n},(_,i)=>`<button data-photo="${i}" aria-label="Foto ${i+1} de ${c.n}"><img src="${photo(c,i).replace(/autos\/([^/]+)$/,'mini/$1')}" loading="lazy" alt=""></button>`).join('')}</div></div>
-<div class="info"><div class="over">${c.kind} · ${c.year}</div>
+<div class="info">
 <h1>${nameOf(c)}</h1><p class="sub">${c.version}</p>
 <strong class="amount">${price(c)}</strong>
 <p class="note">${c.price?'Precio de referencia. Confirmá la disponibilidad antes de venir a la agencia.':'Consultá el precio y la disponibilidad con la agencia.'}</p>
