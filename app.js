@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-/* Fotos y fuentes: si el sitio se abre desde la compu (file://) o desde un lugar sin las carpetas img/, autos/ y mini/,
+/* Fotos: si el sitio se abre desde la compu (file://) o desde un lugar sin las carpetas img/, autos/ y mini/,
    se toman del sitio publicado. Para forzarlo, definí window.ASSET_BASE antes de cargar app.js. */
 const ORIGIN_HOST='automotores-bastiass-mendoza.agustinmondati.chatgpt.site';
 /* Fuera del sitio publicado (la compu o GitHub Pages) las fotos de img/, autos/ y mini/ se piden al sitio publicado */
@@ -9,9 +9,8 @@ if(ASSET){
 const LOCAL=['img/banner-frente.webp'];
 document.querySelectorAll('img[src]').forEach(img=>{const s=img.getAttribute('src');if(/^(img|autos|mini)\//.test(s)&&!LOCAL.includes(s))img.src=ASSET+s});
 const st=document.createElement('style');
-st.textContent=['400','500','600','700','800'].map(w=>`@font-face{font-family:DM;src:url(${ASSET}img/${w}.ttf) format('truetype');font-weight:${w};font-display:swap}`).join('')+`#opiniones figcaption:after{background-image:url(${ASSET}img/google.png)}`;
+st.textContent=`#opiniones figcaption:after{background-image:url(${ASSET}img/google.png)}`;
 document.head.appendChild(st);
-const gf=document.createElement('link');gf.rel='stylesheet';gf.href='https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap';document.head.appendChild(gf);
 }
 const paths={
 pin:'M20 10c0 5.8-8 12-8 12s-8-6.2-8-12a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',

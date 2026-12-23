@@ -1,9 +1,6 @@
-@font-face{font-family:DM;src:url(img/400.ttf) format('truetype');font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:DM;src:url(img/500.ttf) format('truetype');font-style:normal;font-weight:500;font-display:swap}
-@font-face{font-family:DM;src:url(img/600.ttf) format('truetype');font-style:normal;font-weight:600;font-display:swap}
-@font-face{font-family:DM;src:url(img/700.ttf) format('truetype');font-style:normal;font-weight:700;font-display:swap}
-@font-face{font-family:DM;src:url(img/800.ttf) format('truetype');font-style:normal;font-weight:800;font-display:swap}
-:root{--blue:#064ceb;--ink:#10192b;--muted:#535f73;--line:#dce1eb;--light:#f4f7fc;--gap:clamp(16px,1.75vw,28px);font-family:DM,'DM Sans',Arial,sans-serif;color:var(--ink);background:white;line-height:1.5}
+/* Chivo, de Omnibus-Type (Buenos Aires). Licencia en fonts/OFL.txt */
+@font-face{font-family:Chivo;src:url(fonts/chivo.woff2) format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+:root{--blue:#064ceb;--ink:#10192b;--muted:#535f73;--line:#dce1eb;--light:#f4f7fc;--gap:clamp(16px,1.75vw,28px);font-family:Chivo,Arial,sans-serif;color:var(--ink);background:white;line-height:1.5}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 body,h1,h2,h3,p,blockquote{margin:0}
