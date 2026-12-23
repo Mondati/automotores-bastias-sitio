@@ -314,7 +314,7 @@ function markNav(hash){
 $$('#menu a').forEach(a=>{a.removeAttribute('aria-current');if(a.hash===hash)a.setAttribute('aria-current','page')});
 }
 /* En la portada, el menú sigue la sección que se está mirando */
-const spySections=[['#inicio','#inicio'],['.highlights','#inicio'],['#financiacion','#financiacion'],['#nosotros','#nosotros'],['#opiniones','#opiniones'],['#contacto','#contacto']];
+const spySections=[['#inicio','#inicio'],['.highlights','#vehiculos'],['#financiacion','#financiacion'],['#nosotros','#nosotros'],['#opiniones','#opiniones'],['#contacto','#contacto']];
 let spyFrame=0;
 function spyUpdate(){
 spyFrame=0;
