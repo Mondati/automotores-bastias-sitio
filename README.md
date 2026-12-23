@@ -6,8 +6,8 @@ Réplica del sitio actual con los cambios de la revisión UX/UI. Son 4 archivos 
 Subí `index.html`, `style.css`, `app.js`, `reviews.js` y `stock.js` en lugar de los actuales, en el mismo lugar donde están las carpetas `img/`, `autos/` y `mini/`. Para verlo antes de publicar, descomprimí el zip y abrí `index.html` con doble clic. Abierto así, toma las fotos y las fuentes del sitio publicado, así que necesita internet. Publicado en el hosting, usa sus propias carpetas.
 
 ## Qué cambió
-1. **Portada:** sin botones en el banner (decisión de Agustin); el WhatsApp queda en el encabezado y en la franja de contacto.
-2. **Encabezado:** se quitaron Instagram y Facebook (siguen en el pie). El botón de WhatsApp dice «Consultar» y conserva el texto en el celular.
+1. **Portada:** sin botones en el banner (decisión de Agustin); el WhatsApp queda en el botón flotante y en la franja de contacto.
+2. **Encabezado:** se quitaron Instagram y Facebook (siguen en el pie). WhatsApp pasó a un botón flotante, abajo a la derecha.
 3. **Menú:** la sección marcada sigue a la que se está mirando al desplazarse.
 4. **Ficha:**
    - Nuevas acciones «Entregar mi usado» y «Consultar financiación», con mensaje que nombra el vehículo.
@@ -40,7 +40,7 @@ Cada punto está en su propio commit, así se puede aceptar o descartar por sepa
 4. Tipografía Chivo en lugar de DM Sans. Está en **fonts/**: hay que subir esa carpeta al hosting.
 5. Títulos que dicen qué muestra cada sección.
 6. Esquinas rectas en cajas y fotos, 5 px en botones y campos (`--r-box` y `--r-control` en `style.css`).
-7. Encabezado tomado del cartel del frente: panel blanco con el logo, corte en diagonal y azul con los enlaces. WhatsApp es un enlace más.
+7. Encabezado tomado del cartel del frente: panel blanco con el logo, corte en diagonal y azul con los enlaces. WhatsApp pasó a un botón flotante.
 8. Interletrado normal; apenas ajustado en los títulos grandes.
 9. Sin cambios: ningún título usaba degradé.
 10. Textos en grises neutros cálidos.

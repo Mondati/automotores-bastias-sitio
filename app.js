@@ -264,6 +264,8 @@ let target=$('#sharing input'),result=$('#sharing [role=status]');
 try{await navigator.clipboard.writeText(target.value);result.textContent='Enlace copiado.'}
 catch{target.select();result.textContent='Seleccioná Copiar en tu dispositivo.'}
 };
+/* El WhatsApp flotante se retira al llegar a la sección de contacto */
+new IntersectionObserver(([e])=>$('#wafloat').classList.toggle('away',e.isIntersecting),{rootMargin:'0px 0px -90px 0px'}).observe($('#contacto'));
 /* El mapa de Google se carga solo cuando la persona lo pide */
 $('#loadmap').onclick=()=>{
 $('#map').innerHTML='<iframe class="map-frame" allowfullscreen title="Automotores Bastias en Google Maps, avenida Belgrano 734, Tupungato" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Automotores+Bastias%2C+Tupungato%2C+Mendoza%2C+Argentina&amp;z=17&amp;hl=es&amp;output=embed"></iframe>';
