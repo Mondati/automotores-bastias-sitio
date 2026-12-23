@@ -32,6 +32,19 @@ Subí `index.html`, `style.css`, `app.js`, `reviews.js` y `stock.js` en lugar de
    - Etiquetas Open Graph para la vista previa en WhatsApp.
    - Datos estructurados de concesionaria (dirección, horarios, teléfono).
 
+## Rama de prueba: 10 ajustes de diseño
+Cada punto está en su propio commit, así se puede aceptar o descartar por separado.
+1. Sin etiquetas sobre los títulos. En la ficha, el tipo de vehículo pasó a la lista de datos.
+2. Sin la grilla de fondo del recuadro del mapa.
+3. Sin el punto azul del título principal.
+4. Tipografía Chivo en lugar de DM Sans. Está en **fonts/**: hay que subir esa carpeta al hosting.
+5. Títulos que dicen qué muestra cada sección.
+6. Esquinas rectas en cajas y fotos, 5 px en botones y campos (`--r-box` y `--r-control` en `style.css`).
+7. Encabezado tomado del cartel del frente: panel blanco con el logo, corte en diagonal y azul con los enlaces. WhatsApp es un enlace más.
+8. Interletrado normal; apenas ajustado en los títulos grandes.
+9. Sin cambios: ningún título usaba degradé.
+10. Textos en grises neutros cálidos.
+
 ## Para confirmar con la agencia
 - **Horario del sábado.** Puse «Sábados por la tarde, coordiná tu visita por WhatsApp» en lugar de «Consultá por la tarde». Hay que confirmar que es eso lo que quieren decir.
 - **Dominio.** Las URL absolutas de Open Graph y de los datos estructurados apuntan a `automotores-bastiass-mendoza.agustinmondati.chatgpt.site`. Si el sitio pasa a otro dominio, hay que cambiarlas en `index.html`.

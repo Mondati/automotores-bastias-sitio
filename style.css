@@ -41,7 +41,7 @@ nav a[aria-current]::after{content:'';position:absolute;bottom:17%;height:3px;bo
 .scene img{height:96%;object-position:61% 54%}
 .scene:after{content:'';background:linear-gradient(0deg,#10151b 0%,transparent 13%),linear-gradient(90deg,rgba(5,13,24,.51),rgba(5,13,24,.24) 34%,transparent 57%)}
 h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:0}
-.copy h1{font-size:clamp(3.6rem,5.25vw,5.65rem);line-height:1.015;margin:20px 0}
+.copy h1{font-size:clamp(3.6rem,5.25vw,5.65rem);line-height:1.015;letter-spacing:-.015em;margin:20px 0}
 .copy p{font-size:clamp(1.08rem,1.33vw,1.35rem);font-weight:400;color:#fff}
 .finder{background:white;border-radius:var(--r-box);box-shadow:0 9px 32px #0b1b391a,0 1px 5px #0b1b390a;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) .82fr;align-items:center;padding:21px 22px 21px 4px;min-height:102px}
 .field{display:flex;flex-direction:column;position:relative;gap:5px;padding:0 clamp(20px,2vw,38px);cursor:pointer;min-width:0}
@@ -310,7 +310,7 @@ nav{gap:16px}nav a{font-size:.94rem}.head{gap:10px}.utilities{gap:6px}
 .view:first-child{grid-column:1/-1}
 .view:nth-child(2){grid-column:1;grid-row:2/4}
 .view:nth-child(3){grid-column:2;grid-row:2}
-.tour .view{border-radius:var(--r-control)}
+.tour .view{border-radius:var(--r-box)}
 .tour-all{grid-area:3 / 2;justify-self:stretch;align-self:stretch;min-height:44px;padding:8px 4px;gap:7px;font-size:.95rem}
 .tour a{grid-row:4;justify-self:center}
 #photoTitle{font-size:1rem}
@@ -438,11 +438,12 @@ footer#contacto{background:none;color:var(--ink);padding:0}
 
 /* Encabezado como el cartel del frente: panel blanco con el logo, corte en diagonal y azul con los enlaces */
 header{background:var(--blue);box-shadow:none}
-.head{position:relative;isolation:isolate;justify-content:flex-start}
-.head:before{content:'';position:absolute;z-index:-1;inset:0 auto 0 -50vw;width:calc(50vw + clamp(163px,13.5vw,200px) + 44px);background:#fff;clip-path:polygon(0 0,100% 0,calc(100% - 26px) 100%,0 100%)}
+.head{justify-content:flex-start}
+header:before{content:'';position:absolute;z-index:-1;inset:0 auto 0 0;--side:max(6.25%,(100% - 1280px)/2);width:calc(var(--side) + clamp(163px,13.5vw,200px) + 44px);background:#fff;clip-path:polygon(0 0,100% 0,calc(100% - 26px) 100%,0 100%)}
 #toggle{color:#fff}
 #toggle:hover{color:#fff;background:#ffffff26}
 @media(min-width:991px){
+.head,nav{gap:clamp(18px,2.3vw,36px)}
 nav{margin-left:auto}
 nav a,.quick{color:#fff}
 nav a:hover,nav a[aria-current]{color:#fff}
@@ -456,10 +457,14 @@ header .logo:focus-visible{outline-color:#1169ff}
 .head{justify-content:space-between}
 .utilities .quick{display:none}
 }
-@media(max-width:700px){.head:before{width:calc(50vw + min(42vw,155px) + 34px);clip-path:polygon(0 0,100% 0,calc(100% - 19px) 100%,0 100%)}}
+@media(max-width:1150px){header:before{--side:4.5%}}
+@media(max-width:700px){header:before{--side:5%;width:calc(var(--side) + min(42vw,155px) + 34px);clip-path:polygon(0 0,100% 0,calc(100% - 19px) 100%,0 100%)}}
+@media(max-width:410px){header:before{--side:3%}}
 
 /* 8. Banner: foto real del frente de la agencia, a la derecha, fundida con el azul */
 .hero{background:#0d1a30}
+/* El título entra en la parte azul y no tapa el cartel de la foto */
+@media(min-width:701px){.copy h1{font-size:clamp(2.1rem,4vw,4.4rem);line-height:1.06;max-width:7.4em}}
 .hero .scene{left:36%;right:0;width:auto}
 .hero .scene img{height:100%;object-fit:cover;object-position:left 40%;mask-image:none}
 .hero .scene:after{background:linear-gradient(90deg,#0d1a30 0%,rgba(13,26,48,.55) 22%,transparent 50%),linear-gradient(0deg,#0d1a30 0%,transparent 18%)}
